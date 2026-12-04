@@ -1,0 +1,6 @@
+.git
+Dockerfile
+.dockerignore
+README.md
+uploads/found/*
+!uploads/found/index.html

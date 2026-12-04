@@ -1,0 +1,7 @@
+AddType application/manifest+json .webmanifest
+# Block direct web access to internal folders and the SQL script.
+Options -Indexes
+RedirectMatch 403 ^.*/(config|includes|database)/.*$
+<FilesMatch "\.(sql|md)$">
+    Require all denied
+</FilesMatch>
